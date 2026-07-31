@@ -1,6 +1,6 @@
 {
   "name": "@jt122406/address-autocomplete",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "description": "Address Maps AutoComplete Component",
   "private": true,
   "scripts": {
@@ -10,16 +10,16 @@
     "lint:fix": "eslint \"**/*.{ts,tsx}\" --fix"
   },
   "author": "Joseph T. McQuigg",
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@11.18.0",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@typescript-eslint/eslint-plugin": "^8.59.0",
-    "@typescript-eslint/parser": "^8.59.0",
-    "eslint": "^10.2.1",
-    "globals": "^17.5.0",
-    "typedoc": "^0.28.19",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.59.0"
+    "@typescript-eslint/eslint-plugin": "^8.65.0",
+    "@typescript-eslint/parser": "^8.65.0",
+    "eslint": "^10.8.0",
+    "globals": "^17.8.0",
+    "typedoc": "^0.28.20",
+    "typescript": "^7.0.2",
+    "typescript-eslint": "^8.65.0"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com/"

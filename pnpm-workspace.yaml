@@ -1,2 +1,4 @@
 packages:
   - "packages/*"
+minimumReleaseAgeExclude:
+  - '@aws-sdk/credential-providers@3.1099.0'
