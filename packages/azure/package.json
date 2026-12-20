@@ -1,6 +1,6 @@
 {
   "name": "@jt122406/address-autocomplete-azure",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
@@ -18,7 +18,7 @@
     "@jt122406/address-autocomplete-common": "workspace:*"
   },
   "peerDependencies": {
-    "@azure/core-auth": "^1.10.1",
-    "@azure/msal-browser": "^5.7.0"
+    "@azure/core-auth": "^1.11.0",
+    "@azure/msal-browser": "^5.32.0"
   }
 }

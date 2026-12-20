@@ -10,16 +10,16 @@
     "lint:fix": "eslint \"**/*.{ts,tsx}\" --fix"
   },
   "author": "Joseph T. McQuigg",
-  "packageManager": "pnpm@11.18.0",
+  "packageManager": "pnpm@12.30.1",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@typescript-eslint/eslint-plugin": "^8.65.0",
-    "@typescript-eslint/parser": "^8.65.0",
-    "eslint": "^10.8.0",
-    "globals": "^17.8.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
     "typedoc": "^0.28.20",
-    "typescript": "^7.0.2",
-    "typescript-eslint": "^8.65.0"
+    "typescript": "^7.1.2",
+    "typescript-eslint": "^8.76.0"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com/"
